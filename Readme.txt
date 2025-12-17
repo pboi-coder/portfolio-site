@@ -1,7 +1,7 @@
 Personal Portfolio Website - Param Sharma
 
 Overview
-This is the personal portfolio website of Param Sharma, built using HTML5 and CSS3 as part of INFR3120 – Web and Scripting Programming (Assignment 1).  
+This is the personal portfolio website of Param Sharma, built using HTML5 and CSS3  
 
 The portfolio contains 4 pages:
 - Home – Introduction and navigation
@@ -72,7 +72,8 @@ Accessibility** tested with [WAVE](http://wave.webaim.org/)
 Author
 
 Param Sharma**
-Email: [param.sharma@ontariotechu.net]
+Email: [theparamsharma@gmail.com]
+
 
 
 
